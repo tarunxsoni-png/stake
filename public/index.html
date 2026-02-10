@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mines</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="panel">
+      <h1>Mines</h1>
+      <label>
+        Bet amount
+        <input id="betAmount" type="number" min="1" step="0.01" value="10" />
+      </label>
+      <label>
+        Mines
+        <input id="mineCount" type="number" min="1" max="24" value="3" />
+      </label>
+      <button id="startGame">Start Game</button>
+      <button id="cashout" disabled>Cashout</button>
+      <div class="stats">
+        <p>Status: <span id="status">Idle</span></p>
+        <p>Multiplier: <span id="multiplier">1.0000x</span></p>
+        <p>Potential payout: $<span id="payout">0.00</span></p>
+      </div>
+      <p id="message"></p>
+    </section>
+    <section class="board" id="board"></section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
